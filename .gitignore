@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.o
+*.a
+*.elf
+*.bin
+*.map
+
+# Large or local experiment artifacts
+checkpoints/
+datasets/
+data/raw/
+logs/
+*.log

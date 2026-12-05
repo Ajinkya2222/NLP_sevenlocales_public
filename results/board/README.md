@@ -1,0 +1,1 @@
+ESP32-S3 board-panel summaries belong here. Keep board/reference prediction parity separate from ground-truth accuracy. Add serial logs or raw exports only after review for sensitive or restricted content.

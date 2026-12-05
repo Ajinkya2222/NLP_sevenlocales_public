@@ -1,0 +1,1 @@
+Add the reviewed ESP32-S3 firmware source here. The current public snapshot does not include firmware implementation files because the source archive has not been revalidated for completeness and redistribution.

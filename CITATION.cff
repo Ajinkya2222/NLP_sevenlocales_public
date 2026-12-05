@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or refer to this project, please cite it as a software/research project."
+title: "Seven-Locale INT8 Transformer Inference on ESP32-S3"
+type: software
+authors:
+  - family-names: Kulkarni
+    given-names: Ajinkya
+repository-code: "https://github.com/Ajinkya2222/NLP_sevenlocales_public"
+abstract: "A research snapshot describing locale-specific INT8/Q31 Transformer inference evaluation on ESP32-S3 hardware."

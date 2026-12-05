@@ -1,0 +1,1 @@
+Host evaluation summary belongs here. The verified headline figures are documented in the root README and `docs/methodology.md`. Add original CSV exports and run metadata only after checking redistribution permissions.
